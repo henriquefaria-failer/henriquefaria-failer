@@ -6,6 +6,9 @@ My background is in risk, fraud and financial operations for payments and online
 
 ## Projects
 
+### [Moodei](moodei/README.md)
+An app for setting up a new home: list, budget, moving plan, gift list and Dora, an assistant that suggests the next step and changes nothing without the user's yes. I am one of the partners. [Live on the web](https://moodei.com); source code is private.
+
 ### [Escuta](https://github.com/henriquefaria-failer/escuta)
 A call recorder, transcriber and summarizer in a single HTML file. Whisper runs in the browser on WebGPU, Claude writes the summary, and an offline summary takes over when there is no key or the call fails.
 `JavaScript` `Whisper` `transformers.js` `Claude API` `Web Audio`
@@ -20,6 +23,6 @@ Animated folklore series produced entirely in code, in Portuguese and English. O
 - **Product:** TypeScript, React, HTML and CSS
 - **Automation and media:** Python, NumPy, ffmpeg
 
-I build with Claude Code and say so in each repository.
+I build with Claude Code.
 
 [LinkedIn](https://www.linkedin.com/in/henrique-lopes-faria)
